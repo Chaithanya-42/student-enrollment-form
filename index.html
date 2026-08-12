@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Enrollment Form</title>
+
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+
+    <!-- jQuery -->
+    <script
+        src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js">
+    </script>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script
+        src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js">
+    </script>
+
+
+    <!-- JSONPowerDB Common JS -->
+    <script
+        src="http://api.login2explore.com/jpdb/resources/js/0.0.3/jpdb-commons.js">
+    </script>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         MAIN CONTAINER
+    ====================================== -->
+
+    <div class="container">
+
+
+        <!-- =====================================
+             FORM CARD
+        ====================================== -->
+
+        <div class="student-card">
+
+
+            <!-- Heading -->
+
+            <div class="form-header">
+
+                <div class="header-icon">
+                    🎓
+                </div>
+
+                <h2>
+                    Student Enrollment
+                </h2>
+
+                <p>
+                    Enter student details below
+                </p>
+
+            </div>
+
+
+            <!-- =====================================
+                 STUDENT FORM
+            ====================================== -->
+
+            <form id="studentForm">
+
+
+                <!-- Roll Number -->
+
+                <div class="form-group">
+
+                    <label for="rollNo">
+                        Roll No
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="rollNo"
+                        placeholder="Enter Roll Number"
+                        autocomplete="off"
+                        onchange="getStudent();">
+
+                </div>
+
+
+                <!-- Full Name -->
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="fullName"
+                        placeholder="Enter Full Name">
+
+                </div>
+
+
+                <!-- Class -->
+
+                <div class="form-group">
+
+                    <label for="studentClass">
+                        Class
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="studentClass"
+                        placeholder="Enter Class">
+
+                </div>
+
+
+                <!-- Birth Date -->
+
+                <div class="form-group">
+
+                    <label for="birthDate">
+                        Birth Date
+                    </label>
+
+                    <input
+                        type="date"
+                        class="form-control"
+                        id="birthDate">
+
+                </div>
+
+
+                <!-- Address -->
+
+                <div class="form-group">
+
+                    <label for="address">
+                        Address
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="address"
+                        placeholder="Enter Address">
+
+                </div>
+
+
+                <!-- Enrollment Date -->
+
+                <div class="form-group">
+
+                    <label for="enrollmentDate">
+                        Enrollment Date
+                    </label>
+
+                    <input
+                        type="date"
+                        class="form-control"
+                        id="enrollmentDate">
+
+                </div>
+
+
+                <!-- =====================================
+                     BUTTONS
+                ====================================== -->
+
+                <div class="button-area">
+
+
+                    <!-- Save -->
+
+                    <button
+                        type="button"
+                        class="btn"
+                        id="save"
+                        onclick="saveData();"
+                        disabled>
+
+                        <span>💾</span>
+                        Save
+
+                    </button>
+
+
+                    <!-- Change -->
+
+                    <button
+                        type="button"
+                        class="btn"
+                        id="change"
+                        onclick="changeData();"
+                        disabled>
+
+                        <span>✏️</span>
+                        Change
+
+                    </button>
+
+
+                    <!-- Reset -->
+
+                    <button
+                        type="button"
+                        class="btn"
+                        id="reset"
+                        onclick="resetForm();"
+                        disabled>
+
+                        <span>↻</span>
+                        Reset
+
+                    </button>
+
+
+                </div>
+
+
+            </form>
+
+
+            <!-- =====================================
+                 FOOTER
+            ====================================== -->
+
+            <div class="form-footer">
+
+                Student Management System
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         YOUR JAVASCRIPT
+    ====================================== -->
+
+    <script src="index.js"></script>
+
+
+</body>
+
+</html>
