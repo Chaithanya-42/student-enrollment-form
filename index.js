@@ -2,7 +2,7 @@
 // JPDB CONFIGURATION
 // =====================================================
 
-var connToken ="90933448|-31949244935427150|90904156";
+var connToken ="YOUR_JPDB_CONNECTION_TOKEN";
 
 var jpdbBaseURL =
     "http://api.login2explore.com:5577";
